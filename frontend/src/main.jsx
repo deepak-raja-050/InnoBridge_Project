@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { ArrowDown, ArrowRight, ArrowUpRight, Bell, Bookmark, Check, CheckCheck, ChevronDown, CircleHelp, Clock3, Compass, FilePlus2, Filter, FlaskConical, FolderKanban, GraduationCap, Lightbulb, LockKeyhole, LogOut, Menu, MessageCircle, Plus, RefreshCw, Search, Send, ShieldCheck, Sparkles, TrendingUp, Users, X } from 'lucide-react';
 import './styles.css';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001';
 const categories = ['All ideas', 'Technology', 'Healthcare', 'Sustainability', 'Education', 'Community'];
 const initials = (name = 'Student') => name.split(' ').map((part) => part[0]).join('').slice(0, 2).toUpperCase();
 
